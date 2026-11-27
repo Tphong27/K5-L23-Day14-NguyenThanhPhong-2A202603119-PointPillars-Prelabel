@@ -2,7 +2,7 @@
 
 - Mã học viên dùng với `--student`: `119`
 - `seed_tag` trong `frames_A.txt`: `393590736f`
-- Tập A có dùng AI hỗ trợ gợi ý chỉnh cuboid. Tập B có dùng AI hỗ trợ gợi ý một số thao tác xóa, sửa, thêm cuboid qua CVAT SDK; sau đó tôi tiếp tục rà và sửa nhãn trên CVAT trước khi xuất `ref_B.json`.
+- Tập A có dùng AI hỗ trợ gợi ý chỉnh cuboid. Tập B có dùng AI hỗ trợ gợi ý một số thao tác xóa, sửa, thêm cuboid qua CVAT local; sau đó tôi tiếp tục rà và sửa nhãn trên CVAT trước khi xuất `ref_B.json`.
 
 ## 1. Dự đoán trước sweep (bước 5b)
 
